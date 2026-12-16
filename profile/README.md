@@ -1,13 +1,21 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="KeyTrans-RGB-Horizontal-Dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="KeyTrans-RGB-Horizontal-Light.svg">
+    <img alt="Fallback image description" src="KeyTrans-RGB-Horizontal-Light.svg" width="500">
+  </picture>
+</p>
+
 # Overview
-Public keys used to provide end-to-end encrypted communication services are 
-often authenticated solely by the assertion of the communications service provider 
-(e.g., a video conferencing or instant messaging service providers). 
-As a result, the underlying encryption protocols are left vulnerable 
-to eavesdropping and impersonation by a service provider which distributes 
-malicious public keys. To provide confidence to their users and to mitigate 
-this attack, end-to-end encrypted communication service providers are increasingly 
-looking to an authentication service to provide verifiability for 
-identity-to-public-key bindings in the context of their service. 
+Public keys used to provide end-to-end encrypted communication services are
+often authenticated solely by the assertion of the communications service provider
+(e.g., a video conferencing or instant messaging service providers).
+As a result, the underlying encryption protocols are left vulnerable
+to eavesdropping and impersonation by a service provider which distributes
+malicious public keys. To provide confidence to their users and to mitigate
+this attack, end-to-end encrypted communication service providers are increasingly
+looking to an authentication service to provide verifiability for
+identity-to-public-key bindings in the context of their service.
 
 A scheme for providing this verifiability of key bindings must be:
 
@@ -37,4 +45,4 @@ Full charter: https://datatracker.ietf.org/wg/keytrans/about/
 
 
 
- 
+
